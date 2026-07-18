@@ -1,8 +1,13 @@
 /** @type {import('tailwindcss').Config} */
+import defaultTheme from 'tailwindcss/defaultTheme'
+
 export default {
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['var(--font-pretendard)', ...defaultTheme.fontFamily.sans],
+      },
       backgroundImage: {
         "church": "url('./assets/images/twc_front_door.jpeg')",
       },

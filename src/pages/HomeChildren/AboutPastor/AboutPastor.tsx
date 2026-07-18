@@ -5,7 +5,7 @@ import PastorTexts from "./PastorTexts";
 const AboutPaster = () => {
     return (
         <>
-            <div id="pastor" className="relative c_md:grid c_md:grid-cols-10 z-30 h-full p-6 c_md:p-24 c_md:ps-32 text-start transition-all duration-500 ease-in-out">
+            <div id="pastor" className="bg-zinc-50 relative c_md:grid c_md:grid-cols-10 z-30 h-full p-6 c_md:p-24 c_md:ps-32 text-start transition-all duration-500 ease-in-out">
                 <div className="text-black dark:text-white h-screen c_md:col-span-4">
                     <PastorTexts profileImg={PastorParkProfileImg} />
                 </div>

@@ -29,7 +29,7 @@ const MainTexts = ({ onLocationClick }: MainTextsProps) => {
                 <Tippy content="더워드처치 유튜브" key={"youtube"}>
                     <button 
                         className="hover:scale-125 transition-all duration-500 ease-in-out" 
-                        onClick={() => openPopup("https://www.youtube.com/@더워드교회")}>
+                        onClick={() => openPopup("https://www.youtube.com/@라이트하우스노원")}>
                             <FaYoutube className="w-[20px] c_md:w-[30px] h-auto hover:text-red-600 dark:text-white transition-colors duration-500 ease-in-out"/>
                     </button>
                 </Tippy>

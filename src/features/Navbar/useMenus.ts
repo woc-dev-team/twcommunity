@@ -1,5 +1,5 @@
 import { useAtom } from "jotai";
-import { menuToggleAtom, scrollAtom, dropdownAtom, languageAtom } from "../../entities/jotai";
+import { menuToggleAtom, scrollAtom, dropdownAtom } from "../../entities/jotai";
 import { useEffect, useRef } from "react";
 import { languagePacks } from "../../entities/datas";
 
@@ -7,7 +7,7 @@ const useMenus = () => {
     const [isMenuOn, setIsMenuOn] = useAtom<boolean>(menuToggleAtom);
     const [isScrolled, setIsScrolled] = useAtom<boolean>(scrollAtom);
     const [isDroped, setIsDroped] = useAtom<boolean>(dropdownAtom);
-    const [languageIndex, setLanguageIndex] = useAtom<number>(languageAtom);
+    const languageIndex = 0; // force Korean only
     const dropdownRef = useRef<HTMLDivElement>(null);
 
     const moveScrollTo = (id: string) => {
@@ -20,15 +20,13 @@ const useMenus = () => {
         setIsMenuOn(false);
     }
 
-    const clickLanguage = (value: string | null) => {
-        if (value === null || value === "") return;
-        
-        setIsDroped(false);
-        setLanguageIndex(value === "kr" ? 0 : 1);
+    const clickLanguage = (_value: string | null) => {
+        // language selection removed; keep no-op for compatibility
+        return;
     }
 
     const startPopUp = (title: string, url: string) => {
-        if (confirm(title+languagePacks[languageIndex].modal.confirm)) {
+        if (confirm(title + languagePacks[0].modal.confirm)) {
             window.open(url, title);
         }
     }
@@ -48,7 +46,6 @@ const useMenus = () => {
         isDroped,
         setIsDroped,
         languageIndex,
-        setLanguageIndex,
 
         dropdownRef,
         moveScrollTo,
