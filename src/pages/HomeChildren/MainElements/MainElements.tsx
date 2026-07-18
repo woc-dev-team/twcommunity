@@ -33,10 +33,6 @@ const MainElements = () => {
                         alt={"교회 메인 이미지"} 
                         gradation="tbl"
                     />
-                    
-                    {/* 이미지 위에 겹칠 텍스트 레이어 (문구 삭제됨) */}
-                    <div className="absolute inset-0 flex flex-col justify-start items-end -translate-x-10 translate-y-20 text-gray-900 text-4xl xl:text-5xl font-bold text-right z-20">
-                    </div>
                 </div>
                 {/* 모바일 버전 */}
                 <div className="relative row-span-4 h-full c_image:col-span-6 c_image:hidden block">
