@@ -9,7 +9,7 @@ const ChurchNews = ({title}: {title: string}) => {
     return (
         <>
             {/* 블로그 */}
-            <div className="mt-28 c_md:m-0 ps-3 pe-3 transition-all duration-500 ease-in-out mb-20 w-full c_md:w-1/3">
+            <div className="mt-28 c_md:m-0 ps-3 pe-3 transition-all duration-300 ease-in-out mb-20 w-full c_md:w-1/3">
                 <p className="text-2xl c_md:text-3xl mb-4 c_md:mb-10 text-black dark:text-white font-semibold">{title}</p>
                 <div className="h-auto md:h-screen w-full mb-14 md:mb-0 flex flex-col items-center text-center ttext-blue-900 dark:text-blue-100">
                     <div className="w-full mt-5 rounded-lg shadow-lg dark:shadow-slate-700 overflow-hidden">
@@ -24,11 +24,11 @@ const ChurchNews = ({title}: {title: string}) => {
     
                     <div className="text-start w-full mt-10 px-8 py-6 border-0.5 border-gray-100 dark:border-gray-900 rounded-xl shadow-lg dark:shadow-slate-700 text-lg">
                         <div className="pb-3 pt-2">
-                            <p className="text-lg c_lg:text-2xl font-sans tracking-wide flex items-center gap-2 transition-all duration-500 ease-in-out">
+                            <p className="text-lg c_lg:text-2xl font-sans tracking-wide flex items-center gap-2 transition-all duration-300 ease-in-out">
                                 <Calendar className="w-5 h-5 text-blue-900 dark:text-blue-100 me-1" />
                                 <span>{languagePacks[languageIndex].aboutChurch.news.group.title}</span>
                             </p>
-                            <ul className="text-base c_lg:text-xl mt-3 space-y-3 text-gray-700 dark:text-gray-300 font-thin transition-all duration-500 ease-in-out">
+                            <ul className="text-base c_lg:text-xl mt-3 space-y-3 text-gray-700 dark:text-gray-300 font-thin transition-all duration-300 ease-in-out">
                                 <li className="flex items-center gap-2">
                                     <Clock className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" /> 
                                     <span>{languagePacks[languageIndex].aboutChurch.news.group.p1}</span>
@@ -54,11 +54,11 @@ const ChurchNews = ({title}: {title: string}) => {
                     </div>
                     <div className="text-start w-full mt-10 px-8 py-6 border-0.5 border-gray-100 dark:border-gray-900 rounded-xl shadow-lg dark:shadow-slate-700 text-lg">
                         <div className="pb-3 pt-2">
-                            <p className="text-lg c_lg:text-2xl font-sans tracking-wide flex items-center gap-2 transition-all duration-500 ease-in-out">
+                            <p className="text-lg c_lg:text-2xl font-sans tracking-wide flex items-center gap-2 transition-all duration-300 ease-in-out">
                                 <Car className="w-5 h-5 text-blue-900 dark:text-blue-100 me-1" />
                                 <span>{languagePacks[languageIndex].aboutChurch.news.parking.title}</span>
                             </p>
-                            <ul className="text-base c_lg:text-xl mt-3 space-y-3 text-gray-700 dark:text-gray-300 font-thin transition-all duration-500 ease-in-out">
+                            <ul className="text-base c_lg:text-xl mt-3 space-y-3 text-gray-700 dark:text-gray-300 font-thin transition-all duration-300 ease-in-out">
                                 <li className="flex items-center gap-2">
                                     <Clock className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" /> 
                                     <span>{languagePacks[languageIndex].aboutChurch.news.parking.p1}</span>

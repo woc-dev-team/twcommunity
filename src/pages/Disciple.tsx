@@ -46,7 +46,7 @@ const Disciple = () => {
     const getAnimationClass = (animationType: AnimationType): string => {
         const isVisible = visibleElements.has(animationType);
         
-        const baseClasses = "transition-all duration-700 ease-out";
+        const baseClasses = "transition-all duration-300 ease-out";
         
         if (animationType.includes('fade-up')) return `${baseClasses} ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`;
         if (animationType.includes('fade-down')) return `${baseClasses} ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-8'}`;

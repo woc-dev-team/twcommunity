@@ -61,7 +61,7 @@ const NewBeliever = () => {
   const t = content[languageIndex] || content[0]; // 안전장치로 한국어 기본 설정
 
   return (
-    <div id="newer" className="w-full min-h-screen bg-zinc-50 dark:bg-[#0a0a0a] py-24 px-6 md:px-12 flex flex-col items-center justify-center transition-colors duration-500">
+    <div id="newer" className="w-full min-h-screen bg-zinc-50 dark:bg-[#0a0a0a] py-24 px-6 md:px-12 flex flex-col items-center justify-center transition-colors duration-300">
       
       <div className="max-w-4xl w-full text-center mb-20">
         <h2 className="text-zinc-400 uppercase tracking-[0.3em] text-sm mb-4">{t.welcome}</h2>

@@ -9,7 +9,7 @@ const AboutChurch = () => {
 
     return (
         <>
-            <div id="info" className="pt-16 w-full h-full p-5 text-6xl text-center transition-all duration-500 ease-in-out bg-white dark:bg-[#0a0a0a]">
+            <div id="info" className="pt-16 w-full h-full p-5 text-6xl text-center transition-all duration-300 ease-in-out bg-white dark:bg-black">
                 <p className="text-4xl c_md:text-6xl dark:text-white font-bold mb-16">{languagePacks[languageIndex].aboutChurch.title}</p>
 
                 {/* 여기서 세 파트 */}

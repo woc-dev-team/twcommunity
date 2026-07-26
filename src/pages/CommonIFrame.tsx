@@ -61,7 +61,7 @@ const IFrame: FC<IFrameProps> = ({ blogUrl, blogUrlM }) => {
                 title="임베드된 페이지"
                 onLoad={handleLoad} 
                 className={`w-full h-full transform-gpu ${zoomScaleClass} ${originClass} ${translateYClass} 
-                            transition-opacity duration-700 ease-in-out 
+                            transition-opacity duration-300 ease-in-out 
                             ${isLoading ? 'opacity-0' : 'opacity-100'}`}
                 
                 sandbox="allow-popups allow-forms allow-same-origin allow-scripts"

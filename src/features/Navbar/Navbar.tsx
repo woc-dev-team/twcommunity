@@ -11,13 +11,13 @@ const Navbar = () => {
 
     return (
         // shadow-md
-        <nav className={`sticky top-0 z-40 bg-white dark:bg-black transition-all duration-500 ease-in-out w-full
+        <nav className={`sticky top-0 z-40 bg-white dark:bg-black transition-all duration-300 ease-in-out w-full
             ${isScrolled ? 'transition-shadow shadow-md dark:shadow-gray-900' : 'shadow-none'}`}>
             <div className="w-screen flex items-center justify-between mx-auto p-4">
                 {/* 네비게이션 바 로고 */}
-                <a href="http://thewordchurch.or.kr" className="flex items-center space-x-3 rtl:space-x-reverse ms-2 transition-all duration-500 ease-in-out w-auto h-auto">
+                <a href="http://thewordchurch.or.kr" className="flex items-center space-x-3 rtl:space-x-reverse ms-2 transition-all duration-300 ease-in-out w-auto h-auto">
                     <img src={navLogo} alt="대한예수교장로회합동" className="w-9 h-9 xl:w-12 xl:h-12" />
-                    <div className="flex flex-col justify-center transition-all duration-500 ease-in-out text-left">
+                    <div className="flex flex-col justify-center transition-all duration-300 ease-in-out text-left">
                         <span className="font-sans text-xs c_sm:text-base font-medium leading-tight text-gray-500 dark:text-gray-300">
                             LIGHT HOUSE NOWON
                         </span>

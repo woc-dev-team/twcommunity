@@ -8,7 +8,7 @@ import IFrame from "./pages/CommonIFrame";
 
 const App = () => {
   return (
-    <div className="bg-white dark:bg-black p-0 m-0 transition-all duration-500 ease-in-out">
+    <div className="bg-white dark:bg-black p-0 m-0 transition-all duration-300 ease-in-out">
       <DarkMode />
       <Navbar />
       <Routes>

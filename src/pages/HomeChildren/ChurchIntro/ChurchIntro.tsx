@@ -60,7 +60,7 @@ const ChurchIntro = () => {
   const t = content[languageIndex] || content[0];
 
   return (
-    <div id="intro" className="relative w-full min-h-screen flex items-center justify-center bg-white dark:bg-black text-black dark:text-white transition-colors duration-700 overflow-hidden">
+    <div id="intro" className="relative w-full min-h-screen flex items-center justify-center bg-white dark:bg-black text-black dark:text-white transition-colors duration-300 overflow-hidden">
       
       {/* 배경 장식 요소 */}
       <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-gray-100 dark:bg-zinc-900 rounded-full blur-[120px] -z-10" />
