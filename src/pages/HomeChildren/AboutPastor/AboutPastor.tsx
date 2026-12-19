@@ -5,19 +5,19 @@ import PastorTexts from "./PastorTexts";
 const AboutPaster = () => {
     return (
         <>
-            <div id="pastor" className="dark:bg-[#0a0a0a] bg-zinc-50 relative c_md:grid c_md:grid-cols-10 z-30 h-full p-6 c_md:p-24 c_md:ps-32 text-start transition-all duration-300 ease-in-out">
-                <div className="text-black dark:text-white h-screen c_md:col-span-4">
+            <section id="pastor" className="relative z-30 grid min-h-screen grid-cols-1 items-center gap-8 bg-white px-6 py-16 text-start transition-colors duration-300 dark:bg-black dark:text-white sm:px-10 sm:py-20 c_md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] c_md:gap-12 c_md:px-[clamp(2rem,8vw,7rem)]">
+                <div className="text-[#141414] dark:text-[#f4f3f0]">
                     <PastorTexts profileImg={PastorParkProfileImg} />
                 </div>
-                <div className="hidden c_md:block c_md:col-span-6 relative w-auto min-h-screen justify-center items-center">
+                <div className="relative hidden min-h-[65svh] items-center justify-center c_md:flex">
                     <CustomImage
-                        className="w-3/6 h-auto object-cover ml-auto transition-all duration-300 ease-in-out c_md:me-20 hover:scale-105"
+                        className="h-auto max-h-[60svh] w-full max-w-xs"
                         alt="목사님 프로필 이미지"
                         src={PastorParkProfileImg}
                         gradation=""
                     />
                 </div>
-            </div>
+            </section>
         </>
     )
 }

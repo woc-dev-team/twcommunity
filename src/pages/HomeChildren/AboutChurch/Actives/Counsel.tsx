@@ -7,30 +7,51 @@ const Counsel = ({title}: {title: string}) => {
     const { languageIndex, startPopUp } = useMenus();
 
     return (
-        <>
-            {/* 상담 신청 */}
-            <div className="transition-all duration-300 ease-in-out mb-20 w-full c_md:w-1/3">
-                <p className="text-2xl c_md:text-3xl mb-4 c_md:mb-10 text-black dark:text-white font-semibold">{title}</p>
-                <div className="flex-row pt-10">
-                    <button className="w-2/5" onClick={() => startPopUp(languagePacks[languageIndex].aboutChurch.counsel.nurture.title, "https://docs.google.com/forms/d/e/1FAIpQLSclOc3ENeRSNp3gzyt3Xruvfp3ntuvCjuJIoXKeXr-lSIpAkw/viewform")}>
-                        <img src={QRNurture} className="place-self-center rounded-lg hover:scale-105 transition-all duration-300 ease-in-out" />
-                    </button>
-                    <div className="h-full w-full flex flex-col justify-center">
-                        <p className="h-auto w-full text-black dark:text-white text-lg c_md:text-2xl font-sans pt-2 c_md:pt-5">{languagePacks[languageIndex].aboutChurch.counsel.nurture.title}</p>
-                        <p className="h-auto w-4/5 place-self-center text-black dark:text-white text-base c_md:text-lg font-thin pt-2">{languagePacks[languageIndex].aboutChurch.counsel.nurture.desciption}</p>
-                    </div>
+        <article className="flex min-w-0 flex-col rounded-2xl border border-black/10 bg-white/70 p-5 shadow-sm transition-colors duration-300 dark:border-white/10 dark:bg-[#242424] sm:col-span-2 sm:p-6 c_lg:col-span-1">
+            <header className="mb-5 flex items-end justify-between gap-3 sm:mb-6">
+                <div>
+                    <p className="mb-2 text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-[#6e94c7] dark:text-[#93aec6]">
+                        03 / Care
+                    </p>
+                    <h3 className="text-xl font-semibold tracking-tight text-[#141414] dark:text-[#f4f3f0] sm:text-2xl">
+                        {title}
+                    </h3>
                 </div>
-                <div className="flex-row mt-24 c_md:pt-0">
-                    <button className="w-2/5" onClick={() => startPopUp(languagePacks[languageIndex].aboutChurch.counsel.counseling.title, "https://docs.google.com/forms/d/e/1FAIpQLSfHjzaTOq0CYpptmyrdpmGNFu6oVOV9Qcf-v1p_w6oE7X1z8w/viewform")}>
-                        <img src={QRCounseling} className="place-self-center rounded-lg hover:scale-105 transition-all duration-300 ease-in-out" />
-                    </button>
-                    <div className="h-full w-full flex flex-col justify-center">
-                        <p className="h-auto w-full text-black dark:text-white text-lg c_md:text-2xl font-sans pt-2 c_md:pt-5">{languagePacks[languageIndex].aboutChurch.counsel.counseling.title}</p>
-                        <p className="h-auto w-4/5 place-self-center text-black dark:text-white text-base c_md:text-lg font-thin pt-2">{languagePacks[languageIndex].aboutChurch.counsel.counseling.desciption}</p>
-                    </div>
-                </div>
+                <span aria-hidden="true" className="mb-1 h-px w-10 shrink-0 bg-[#6e94c7]/60 dark:bg-[#93aec6]/60" />
+            </header>
+            <div className="grid gap-3 md:grid-cols-2 c_lg:grid-cols-1">
+                <button
+                    aria-label={languagePacks[languageIndex].aboutChurch.counsel.nurture.title}
+                    className="flex min-w-0 items-center gap-4 rounded-xl border border-black/10 bg-[#f4f3f0]/70 p-3 text-left transition-colors hover:border-[#6e94c7]/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6e94c7] dark:border-white/10 dark:bg-white/[0.03] dark:hover:border-[#93aec6]/50 sm:p-4"
+                    onClick={() => startPopUp(languagePacks[languageIndex].aboutChurch.counsel.nurture.title, "https://docs.google.com/forms/d/e/1FAIpQLSclOc3ENeRSNp3gzyt3Xruvfp3ntuvCjuJIoXKeXr-lSIpAkw/viewform")}
+                >
+                    <img src={QRNurture} alt="" className="w-16 shrink-0 rounded-md sm:w-20" />
+                    <span className="min-w-0">
+                        <span className="block text-sm font-medium leading-6 text-[#141414] dark:text-[#f4f3f0] sm:text-base">
+                            {languagePacks[languageIndex].aboutChurch.counsel.nurture.title}
+                        </span>
+                        <span className="mt-1 block text-xs font-normal leading-5 text-zinc-600 dark:text-zinc-400 sm:text-sm">
+                            {languagePacks[languageIndex].aboutChurch.counsel.nurture.desciption}
+                        </span>
+                    </span>
+                </button>
+                <button
+                    aria-label={languagePacks[languageIndex].aboutChurch.counsel.counseling.title}
+                    className="flex min-w-0 items-center gap-4 rounded-xl border border-black/10 bg-[#f4f3f0]/70 p-3 text-left transition-colors hover:border-[#6e94c7]/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6e94c7] dark:border-white/10 dark:bg-white/[0.03] dark:hover:border-[#93aec6]/50 sm:p-4"
+                    onClick={() => startPopUp(languagePacks[languageIndex].aboutChurch.counsel.counseling.title, "https://docs.google.com/forms/d/e/1FAIpQLSfHjzaTOq0CYpptmyrdpmGNFu6oVOV9Qcf-v1p_w6oE7X1z8w/viewform")}
+                >
+                    <img src={QRCounseling} alt="" className="w-16 shrink-0 rounded-md sm:w-20" />
+                    <span className="min-w-0">
+                        <span className="block text-sm font-medium leading-6 text-[#141414] dark:text-[#f4f3f0] sm:text-base">
+                            {languagePacks[languageIndex].aboutChurch.counsel.counseling.title}
+                        </span>
+                        <span className="mt-1 block text-xs font-normal leading-5 text-zinc-600 dark:text-zinc-400 sm:text-sm">
+                            {languagePacks[languageIndex].aboutChurch.counsel.counseling.desciption}
+                        </span>
+                    </span>
+                </button>
             </div>
-        </>
+        </article>
     )
 }
 

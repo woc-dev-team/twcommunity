@@ -7,14 +7,14 @@ import NewBeliever from "./HomeChildren/NewBeliever/NewBeliver";
 
 const HomeScreen = () => {
   return (
-    <div id="home">
+    <main id="home" className="overflow-hidden bg-[#f4f3f0] text-[#141414] dark:bg-[#1b1b1b] dark:text-[#f4f3f0]">
       <MainElements />
       <ChurchIntro />
       <NewBeliever />
       <ChurchVision />
       <AboutPaster />
       <AboutChurch /> 
-    </div>
+    </main>
   )
 }
 

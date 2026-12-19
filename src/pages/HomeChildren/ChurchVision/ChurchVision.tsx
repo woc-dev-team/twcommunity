@@ -7,12 +7,12 @@ const ChurchVision = () => {
     const { darkMode } = useDarkMode();
 
     return (
-        <div id="vision" className="bg-white dark:bg-black relative z-20 mt-10 h-screen p-8 c_md:p-20 transition-all duration-300 ease-in-out c_image:grid c_image:grid-cols-10 gap-4">
-            <div className="w-5/6 h-5/6 hidden c_image:block c_image:col-span-4 z-20">
-                <img src={darkMode ? TWCDarkLogo : TWCLightLogo} alt="TheWordChurchLogo" className="w-auto h-auto object-cover" />
+        <section id="vision" className="relative z-20 grid min-h-screen grid-cols-1 items-center gap-10 bg-[#f4f3f0] px-6 py-16 text-[#141414] transition-colors duration-300 dark:bg-[#1b1b1b] dark:text-[#f4f3f0] sm:px-10 sm:py-20 c_image:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] c_image:gap-14 c_image:px-[clamp(2rem,8vw,7rem)]">
+            <div className="mx-auto hidden w-full max-w-sm c_image:block">
+                <img src={darkMode ? TWCDarkLogo : TWCLightLogo} alt="The Word Church" className="aspect-square h-auto w-full object-contain" />
             </div>
             <VisionTexts />
-        </div>
+        </section>
     )
 }
 

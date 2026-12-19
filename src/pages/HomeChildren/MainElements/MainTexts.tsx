@@ -23,42 +23,52 @@ const MainTexts = ({ onLocationClick }: MainTextsProps) => {
                 href="https://lhm.kr/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center hover:scale-105 transition-all duration-300 ease-in-out"
+                className="inline-flex items-center transition-transform duration-300 hover:scale-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#6e94c7]"
             >
                 <img
                     src={lightHouseIcon}
                     alt="light house icon"
-                    className="object-contain mb-2 w-[90px] sm:w-[120px] md:w-[150px] brightness-100 contrast-100 dark:brightness-0 dark:contrast-200 dark:invert"
+                    className="mb-3 w-20 object-contain brightness-100 contrast-100 dark:brightness-0 dark:contrast-200 dark:invert sm:w-24 c_image:w-28"
                 />
             </a>
-            <span className="hidden text-sm c_md:text-lg c_sm:block text-black dark:text-white p-2">WELCOME TO THE WORD CHURCH!</span>
-            <span className="block text-sm c_md:text-lg c_sm:hidden text-black dark:text-white p-2">WELCOME TO WORD CHURCH!</span>
-            <p className="text-black dark:text-white p-2 text-4xl c_lg:text-5xl twc_main_text_xl:text-7xl font-semibold transition-all duration-300 ease-in-out hover:scale-105">{languagePacks[languageIndex].mainTexts?.title}</p>
-            <p className="text-black dark:text-white p-2 text-sm c_md:text-lg">{languagePacks[languageIndex].mainTexts?.word}</p>
-            {/* 3. props로 받은 onLocationClick 함수를 버튼 클릭 시 실행합니다. */}
-            <button onClick={onLocationClick}>
-                <p className="dark:text-white p-2 text-sm c_md:text-xl dark:hover:bg-gray-500 hover:bg-gray-200 hover:scale-105 rounded-lg transition-all duration-300 ease-in-out">{languagePacks[languageIndex].mainTexts?.location}</p>
+            <span className="mb-3 px-1 text-[0.7rem] font-semibold tracking-[0.2em] text-[#6e94c7] dark:text-[#93aec6] sm:text-xs">
+                WELCOME TO THE WORD CHURCH
+            </span>
+            <h1 className="max-w-[13ch] px-1 text-[clamp(2.5rem,6.4vw,5.5rem)] font-semibold leading-[1.08] tracking-[-0.045em] text-[#141414] dark:text-[#f4f3f0]">
+                {languagePacks[languageIndex].mainTexts?.title}
+            </h1>
+            <p className="mt-5 max-w-lg px-1 text-sm leading-7 text-zinc-600 dark:text-zinc-300 sm:text-base c_image:text-lg">
+                {languagePacks[languageIndex].mainTexts?.word}
+            </p>
+            <button
+                onClick={onLocationClick}
+                className="mt-7 inline-flex w-fit items-center rounded-full border border-black/15 px-5 py-3 text-sm font-medium text-[#141414] transition-colors hover:border-[#6e94c7] hover:bg-[#6e94c7]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6e94c7] dark:border-white/20 dark:text-[#f4f3f0] dark:hover:border-[#93aec6] dark:hover:bg-[#93aec6]/10"
+            >
+                {languagePacks[languageIndex].mainTexts?.location}
             </button>
-            <div className="p-2 mt-2 c_md:mt-10 flex w-2/5 c_md:w-1/2 h-auto justify-between items-center">
+            <div className="mt-9 flex w-fit items-center gap-5">
                 <Tippy content="더워드처치 유튜브" key={"youtube"}>
                     <button 
-                        className="hover:scale-125 transition-all duration-300 ease-in-out" 
+                        aria-label="YouTube"
+                        className="transition-transform duration-300 hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#6e94c7]" 
                         onClick={() => openPopup("https://www.youtube.com/@라이트하우스노원")}>
-                            <FaYoutube className="w-[20px] c_md:w-[30px] h-auto hover:text-red-600 dark:text-white transition-colors duration-300 ease-in-out"/>
+                            <FaYoutube className="h-5 w-5 text-zinc-600 transition-colors hover:text-red-600 dark:text-zinc-300 sm:h-6 sm:w-6"/>
                     </button>
                 </Tippy>
                 <Tippy content="더워드처치 인스타그램" key={"instagram"}>
                     <button 
-                        className="hover:scale-125 transition-all duration-300 ease-in-out" 
+                        aria-label="Instagram"
+                        className="transition-transform duration-300 hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#6e94c7]" 
                         onClick={() => openPopup("https://www.instagram.com/p/DBsdQS8SccW/?img_index=2")}>
-                            <FaInstagram className="w-[20px] c_md:w-[30px] h-auto hover:text-[#8134af] dark:text-white transition-colors duration-300 ease-in-out"/>
+                            <FaInstagram className="h-5 w-5 text-zinc-600 transition-colors hover:text-[#8134af] dark:text-zinc-300 sm:h-6 sm:w-6"/>
                     </button>
                 </Tippy>
                 <Tippy content="더워드처치 블로그" key={"blog"}>
                     <button
-                        className="hover:scale-125 transition-all duration-300 ease-in-out" 
+                        aria-label="Blog"
+                        className="transition-transform duration-300 hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#6e94c7]" 
                         onClick={() => openPopup("https://blog.naver.com/thewordchurch__")}>
-                            <FaRegNewspaper className="w-[20px] c_md:w-[30px] h-auto hover:text-[#2db400] transition-colors duration-300 ease-in-out dark:text-white"/>
+                            <FaRegNewspaper className="h-5 w-5 text-zinc-600 transition-colors hover:text-[#2db400] dark:text-zinc-300 sm:h-6 sm:w-6"/>
                     </button>
                 </Tippy>
             </div>

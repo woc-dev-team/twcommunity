@@ -7,72 +7,77 @@ const ChurchNews = ({title}: {title: string}) => {
     const { languageIndex } = useMenus();
 
     return (
-        <>
-            {/* 블로그 */}
-            <div className="mt-28 c_md:m-0 ps-3 pe-3 transition-all duration-300 ease-in-out mb-20 w-full c_md:w-1/3">
-                <p className="text-2xl c_md:text-3xl mb-4 c_md:mb-10 text-black dark:text-white font-semibold">{title}</p>
-                <div className="h-auto md:h-screen w-full mb-14 md:mb-0 flex flex-col items-center text-center ttext-blue-900 dark:text-blue-100">
-                    <div className="w-full mt-5 rounded-lg shadow-lg dark:shadow-slate-700 overflow-hidden">
-                        <div className="aspect-video bg-gray-100">
-                            <VideoEmbed 
-                                className="w-full h-full rounded-lg"
-                                url="https://www.youtube.com/playlist?list=PLVELI33TDDSc&index=1&autoplay=1&mute=1" 
-                                autoplay={true}
-                            />
-                        </div>
-                    </div>
-    
-                    <div className="text-start w-full mt-10 px-8 py-6 border-0.5 border-gray-100 dark:border-gray-900 rounded-xl shadow-lg dark:shadow-slate-700 text-lg">
-                        <div className="pb-3 pt-2">
-                            <p className="text-lg c_lg:text-2xl font-sans tracking-wide flex items-center gap-2 transition-all duration-300 ease-in-out">
-                                <Calendar className="w-5 h-5 text-blue-900 dark:text-blue-100 me-1" />
-                                <span>{languagePacks[languageIndex].aboutChurch.news.group.title}</span>
-                            </p>
-                            <ul className="text-base c_lg:text-xl mt-3 space-y-3 text-gray-700 dark:text-gray-300 font-thin transition-all duration-300 ease-in-out">
-                                <li className="flex items-center gap-2">
-                                    <Clock className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" /> 
-                                    <span>{languagePacks[languageIndex].aboutChurch.news.group.p1}</span>
-                                </li>
-                                <li className="flex items-center gap-2">
-                                    <Users className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" />
-                                    <span>{languagePacks[languageIndex].aboutChurch.news.group.p2}</span>
-                                </li>
-                                <li className="flex items-center gap-2">
-                                    <BookOpen className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" />
-                                    <span>{languagePacks[languageIndex].aboutChurch.news.group.p3}</span>
-                                </li>
-                                <li className="flex items-center gap-2">
-                                    <BookOpen className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" />
-                                    <span>{languagePacks[languageIndex].aboutChurch.news.group.p4}</span>
-                                </li>
-                                <li className="flex items-center gap-2">
-                                    <Hand className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" />
-                                    <span>{languagePacks[languageIndex].aboutChurch.news.group.p5}</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div className="text-start w-full mt-10 px-8 py-6 border-0.5 border-gray-100 dark:border-gray-900 rounded-xl shadow-lg dark:shadow-slate-700 text-lg">
-                        <div className="pb-3 pt-2">
-                            <p className="text-lg c_lg:text-2xl font-sans tracking-wide flex items-center gap-2 transition-all duration-300 ease-in-out">
-                                <Car className="w-5 h-5 text-blue-900 dark:text-blue-100 me-1" />
-                                <span>{languagePacks[languageIndex].aboutChurch.news.parking.title}</span>
-                            </p>
-                            <ul className="text-base c_lg:text-xl mt-3 space-y-3 text-gray-700 dark:text-gray-300 font-thin transition-all duration-300 ease-in-out">
-                                <li className="flex items-center gap-2">
-                                    <Clock className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" /> 
-                                    <span>{languagePacks[languageIndex].aboutChurch.news.parking.p1}</span>
-                                </li>
-                                <li className="flex items-center gap-2">
-                                    <Clock className="w-4 h-4 text-blue-900 dark:text-blue-100 me-1" />
-                                    <span>{languagePacks[languageIndex].aboutChurch.news.parking.p2}</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
+        <article className="flex min-w-0 flex-col rounded-2xl border border-black/10 bg-white/70 p-5 shadow-sm transition-colors duration-300 dark:border-white/10 dark:bg-[#242424] sm:p-6">
+            <header className="mb-5 flex items-end justify-between gap-3 sm:mb-6">
+                <div>
+                    <p className="mb-2 text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-[#6e94c7] dark:text-[#93aec6]">
+                        02 / Community
+                    </p>
+                    <h3 className="text-xl font-semibold tracking-tight text-[#141414] dark:text-[#f4f3f0] sm:text-2xl">
+                        {title}
+                    </h3>
+                </div>
+                <span aria-hidden="true" className="mb-1 h-px w-10 shrink-0 bg-[#6e94c7]/60 dark:bg-[#93aec6]/60" />
+            </header>
+
+            <div className="w-full overflow-hidden rounded-xl border border-black/10 bg-zinc-200 dark:border-white/10 dark:bg-zinc-800">
+                <div className="aspect-video">
+                    <VideoEmbed
+                        className="h-full w-full"
+                        url="https://www.youtube.com/playlist?list=PLVELI33TDDSc&index=1&autoplay=1&mute=1"
+                        autoplay={true}
+                    />
                 </div>
             </div>
-        </>
+
+            <div className="mt-5 space-y-4 sm:mt-6">
+                <section className="rounded-xl border border-black/10 bg-[#f4f3f0]/70 p-4 dark:border-white/10 dark:bg-white/[0.03] sm:p-5">
+                    <h4 className="flex items-center gap-2 text-sm font-semibold tracking-tight text-[#141414] dark:text-[#f4f3f0] sm:text-base">
+                        <Calendar className="h-5 w-5 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                        {languagePacks[languageIndex].aboutChurch.news.group.title}
+                    </h4>
+                    <ul className="mt-3 space-y-2.5 text-sm font-light leading-6 text-zinc-600 dark:text-zinc-300">
+                        <li className="flex items-start gap-2">
+                            <Clock className="mt-1 h-4 w-4 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                            <span>{languagePacks[languageIndex].aboutChurch.news.group.p1}</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                            <Users className="mt-1 h-4 w-4 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                            <span>{languagePacks[languageIndex].aboutChurch.news.group.p2}</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                            <BookOpen className="mt-1 h-4 w-4 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                            <span>{languagePacks[languageIndex].aboutChurch.news.group.p3}</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                            <BookOpen className="mt-1 h-4 w-4 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                            <span>{languagePacks[languageIndex].aboutChurch.news.group.p4}</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                            <Hand className="mt-1 h-4 w-4 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                            <span>{languagePacks[languageIndex].aboutChurch.news.group.p5}</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section className="rounded-xl border border-black/10 bg-[#f4f3f0]/70 p-4 dark:border-white/10 dark:bg-white/[0.03] sm:p-5">
+                    <h4 className="flex items-center gap-2 text-sm font-semibold tracking-tight text-[#141414] dark:text-[#f4f3f0] sm:text-base">
+                        <Car className="h-5 w-5 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                        {languagePacks[languageIndex].aboutChurch.news.parking.title}
+                    </h4>
+                    <ul className="mt-3 space-y-2.5 text-sm font-light leading-6 text-zinc-600 dark:text-zinc-300">
+                        <li className="flex items-start gap-2">
+                            <Clock className="mt-1 h-4 w-4 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                            <span>{languagePacks[languageIndex].aboutChurch.news.parking.p1}</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                            <Clock className="mt-1 h-4 w-4 shrink-0 text-[#6e94c7] dark:text-[#93aec6]" />
+                            <span>{languagePacks[languageIndex].aboutChurch.news.parking.p2}</span>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </article>
     )
 }
 

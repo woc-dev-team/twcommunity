@@ -2,14 +2,11 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tsconfigPaths from "vite-tsconfig-paths";
 import path from "path";
-import dotenv from "dotenv";
 
-dotenv.config();
-
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   assetsInclude: ["**/*.png", "**/*.jpeg", "**/*.jpg", "**/*.svg"],
   plugins: [react(), tsconfigPaths()],
-  base: "./",
+  base: mode === "production" ? "/" : "/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
@@ -17,14 +14,14 @@ export default defineConfig({
   },
   server: {
     host: "0.0.0.0",
-    port: 5173, 
+    port: 5173,
     strictPort: true,
     proxy: {
-      '/v1': {
-        target: 'https://openapi.naver.com',
+      "/v1": {
+        target: "https://openapi.naver.com",
         changeOrigin: true,
         secure: false,
       },
     },
   },
-});
+}));

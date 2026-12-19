@@ -61,59 +61,59 @@ const NewBeliever = () => {
   const t = content[languageIndex] || content[0]; // 안전장치로 한국어 기본 설정
 
   return (
-    <div id="newer" className="w-full min-h-screen bg-zinc-50 dark:bg-[#0a0a0a] py-24 px-6 md:px-12 flex flex-col items-center justify-center transition-colors duration-300">
+    <section id="newer" className="flex min-h-screen w-full flex-col items-center justify-center bg-white px-5 py-16 text-[#141414] transition-colors duration-300 dark:bg-black text-black dark:text-white sm:px-8 sm:py-20 lg:px-12">
       
-      <div className="max-w-4xl w-full text-center mb-20">
-        <h2 className="text-zinc-400 uppercase tracking-[0.3em] text-sm mb-4">{t.welcome}</h2>
-        <h1 className="text-4xl md:text-5xl font-light text-zinc-900 dark:text-zinc-100 leading-tight">
+      <div className="mb-12 w-full max-w-4xl text-center sm:mb-16">
+        <h2 className="mb-4 text-xs font-semibold uppercase tracking-[0.24em] text-[#6e94c7] dark:text-[#93aec6] sm:text-sm">{t.welcome}</h2>
+        <h1 className="text-balance text-[clamp(2rem,5.5vw,4rem)] font-light leading-[1.18] tracking-[-0.035em] text-[#141414] dark:text-[#f4f3f0]">
           {t.title_1} <br />
-          <span className="font-semibold underline underline-offset-[12px] decoration-zinc-300 dark:decoration-zinc-700">
+          <span className="font-semibold decoration-[#6e94c7]/60 underline decoration-1 underline-offset-8 dark:decoration-[#93aec6]/60 sm:underline-offset-[10px]">
             {t.title_2}
           </span>
         </h1>
       </div>
 
-      <div className="max-w-5xl w-full grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+      <div className="grid w-full max-w-5xl grid-cols-1 items-start gap-10 sm:gap-12 c_image:grid-cols-2 c_image:gap-14">
         
-        <div className="space-y-8 border-l border-zinc-200 dark:border-zinc-800 pl-8">
-          <p className="text-lg md:text-xl text-zinc-700 dark:text-zinc-300 leading-loose font-light break-keep">
+        <div className="space-y-6 border-l border-[#6e94c7]/40 pl-5 sm:space-y-8 sm:pl-8 dark:border-[#93aec6]/40">
+          <p className="break-keep text-base font-light leading-8 text-zinc-700 dark:text-zinc-300 sm:text-lg sm:leading-9">
             {t.desc_1}
           </p>
           
-          <div className="pt-6">
-            <p className="text-sm text-zinc-500 dark:text-zinc-500 italic">
+          <div className="border-t border-black/10 pt-5 dark:border-white/10 sm:pt-6">
+            <p className="text-sm italic leading-7 text-zinc-500 dark:text-zinc-400 sm:text-base">
               "{t.quote}"
             </p>
           </div>
         </div>
 
-        <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 p-10 md:p-12 shadow-sm rounded-2xl">
-          <h3 className="text-xl font-bold mb-8 text-black dark:text-white">{t.card_title}</h3>
+        <div className="rounded-xl border border-black/10 bg-white/70 p-6 shadow-sm dark:border-white/10 dark:bg-[#242424] sm:p-8 lg:p-10">
+          <h3 className="mb-6 text-lg font-semibold tracking-tight text-[#141414] dark:text-[#f4f3f0] sm:mb-8 sm:text-xl">{t.card_title}</h3>
           
-          <ul className="space-y-6">
+          <ul className="space-y-5 sm:space-y-6">
             {t.items.map((item, index) => (
               <li key={index} className="group">
                 <div className="flex flex-col">
-                  <span className="text-md font-semibold text-zinc-900 dark:text-zinc-100 group-hover:text-zinc-500 transition-colors">
+                  <span className="text-base font-medium text-zinc-900 transition-colors group-hover:text-[#6e94c7] dark:text-zinc-100 dark:group-hover:text-[#93aec6]">
                     {item.title}
                   </span>
-                  <span className="text-sm text-zinc-500 dark:text-zinc-400 mt-1">
+                  <span className="mt-1 text-sm leading-6 text-zinc-500 dark:text-zinc-400">
                     {item.desc}
                   </span>
                 </div>
-                {index !== t.items.length - 1 && <div className="h-[1px] w-full bg-zinc-100 dark:bg-zinc-800 mt-6" />}
+                {index !== t.items.length - 1 && <div className="mt-5 h-px w-full bg-black/10 dark:bg-white/10 sm:mt-6" />}
               </li>
             ))}
           </ul>
 
-          <div className="mt-12 p-4 bg-zinc-50 dark:bg-zinc-800/50 rounded-lg text-center">
-            <p className="text-sm text-zinc-600 dark:text-zinc-400">
+          <div className="mt-8 rounded-lg border border-[#6e94c7]/20 bg-[#6e94c7]/5 p-4 text-center dark:border-[#93aec6]/20 dark:bg-[#93aec6]/5 sm:mt-10">
+            <p className="text-sm leading-6 text-zinc-600 dark:text-zinc-300">
               {t.footer}
             </p>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
