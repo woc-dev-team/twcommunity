@@ -32,10 +32,9 @@ interface ModalProps {
 }
 
 interface PopupModalProps {
-    title: string;
     img: string;
+    popupId: string;
     alt: string;
-    close: string;
 }
 
 interface NavListProps {

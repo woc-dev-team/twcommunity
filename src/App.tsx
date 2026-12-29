@@ -5,13 +5,15 @@ import Sidebar from "./features/Sidebar/Sidebar";
 import { Route, Routes } from "react-router-dom";
 import Disciple from "./pages/Disciple";
 import IFrame from "./pages/CommonIFrame";
+import PopupModal from "./features/Modal/PopupModal";
+import popupImage from "./assets/images/261229_worship_popup.png";
 
 const App = () => {
   return (
     <div className="bg-white dark:bg-black p-0 m-0 transition-all duration-300 ease-in-out">
       <DarkMode />
       <Navbar />
-      // 여기에 팝업창 추가
+      <PopupModal img={popupImage} popupId="twc-church-ad" alt="더워드교회 안내" />
       <Routes>
         <Route path="/" element={<HomeScreen />} />
         <Route path="/disciple" element={<Disciple />} />
