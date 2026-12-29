@@ -13,7 +13,7 @@ const Navbar = () => {
         // shadow-md
         <nav className={`sticky top-0 z-40 bg-white dark:bg-black transition-all duration-300 ease-in-out w-full
             ${isScrolled ? 'transition-shadow shadow-md dark:shadow-gray-900' : 'shadow-none'}`}>
-            <div className="w-screen flex items-center justify-between mx-auto p-4">
+            <div className="w-full flex items-center justify-between mx-auto p-4">
                 {/* 네비게이션 바 로고 */}
                 <a href="http://thewordchurch.or.kr" className="flex items-center space-x-3 rtl:space-x-reverse ms-2 transition-all duration-300 ease-in-out w-auto h-auto">
                     <img src={navLogo} alt="대한예수교장로회합동" className="w-9 h-9 xl:w-12 xl:h-12" />

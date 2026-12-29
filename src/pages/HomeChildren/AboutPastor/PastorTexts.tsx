@@ -4,15 +4,20 @@ import useMenus from "../../../features/Navbar/useMenus";
 import { languagePacks } from "../../../entities/datas";
 import useBlog from "../../../features/NaverBlogs/useBlog";
 
-const PastorTexts = ({profileImg}: PastorTextsProps) => {
+const PastorTexts = ({ profileImg }: PastorTextsProps) => {
     const { languageIndex } = useMenus();
     const { openPopup } = useBlog();
 
     return (
         <>
             <p className="text-[clamp(2rem,5vw,3.75rem)] font-semibold leading-tight tracking-[-0.04em] text-[#141414] dark:text-[#f4f3f0]">{languagePacks[languageIndex].pastorTexts.title}</p>
-            <div className="relative my-8 flex justify-center c_md:hidden">
-                <CustomImage className="aspect-[4/5] w-40 max-w-full rounded-xl object-cover shadow-xl shadow-black/10 dark:shadow-black/30 sm:w-52" alt="목사님 프로필 이미지" src={profileImg} gradation="b"/>
+            <div className="my-6 flex min-w-0 justify-center c_md:hidden">
+                <CustomImage
+                    className="h-auto max-h-[35svh] w-full max-w-xs object-contain"
+                    alt="목사님 프로필 이미지"
+                    src={profileImg}
+                    gradation=""
+                />
             </div>
             <p className="mt-3 text-lg font-medium text-[#6e94c7] dark:text-[#93aec6] sm:text-xl">{languagePacks[languageIndex].pastorTexts.name}</p>
             <div className="mt-6 space-y-4 text-base font-light leading-8 text-zinc-600 dark:text-zinc-300 sm:mt-8 sm:text-lg sm:leading-9">

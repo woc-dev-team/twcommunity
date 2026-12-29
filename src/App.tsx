@@ -11,6 +11,7 @@ const App = () => {
     <div className="bg-white dark:bg-black p-0 m-0 transition-all duration-300 ease-in-out">
       <DarkMode />
       <Navbar />
+      // 여기에 팝업창 추가
       <Routes>
         <Route path="/" element={<HomeScreen />} />
         <Route path="/disciple" element={<Disciple />} />
@@ -21,7 +22,7 @@ const App = () => {
               blogUrlM="https://m.blog.naver.com/thewordchurch__?tab=1"
             />}
         />
-        <Route path="/work" 
+        <Route path="/work"
           element={
             <IFrame 
               blogUrl="https://blog.naver.com/thewordchurch_"

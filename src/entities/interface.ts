@@ -31,6 +31,13 @@ interface ModalProps {
     close: string;
 }
 
+interface PopupModalProps {
+    title: string;
+    img: string;
+    alt: string;
+    close: string;
+}
+
 interface NavListProps {
     menuText: string;
     menuLink: string;
@@ -63,5 +70,6 @@ export type {
     PastorTextsProps,
     CustomImageProps,
     BlogListProps,
+    PopupModalProps,
     VideoEmbedProps
 }

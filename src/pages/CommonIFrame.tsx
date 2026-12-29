@@ -45,7 +45,7 @@ const IFrame: FC<IFrameProps> = ({ blogUrl, blogUrlM }) => {
     const translateYClass = blogUrl === "https://blog.naver.com/thewordchurch__" ? "translate-y-[-20%]" : "translate-y-[0%]";
 
     return (
-        <div className="fixed top-0 left-0 w-screen max-h-full h-screen overflow-hidden bg-white dark:bg-gray-900">
+        <div className="fixed inset-0 overflow-hidden bg-white dark:bg-gray-900">
             
             {isLoading && (
                 <div className="absolute inset-0 z-50 flex flex-col items-center justify-center bg-white dark:bg-gray-900">
