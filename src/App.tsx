@@ -6,7 +6,7 @@ import { Route, Routes } from "react-router-dom";
 import Disciple from "./pages/Disciple";
 import IFrame from "./pages/CommonIFrame";
 import PopupModal from "./features/Modal/PopupModal";
-import popupImage from "./assets/images/261229_worship_popup.png";
+import popupImage from "./assets/images/261229_worship_popup.jpeg";
 
 const App = () => {
   return (
